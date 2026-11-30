@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView android:id="@id/card_view" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_margin="10.0dp" card_view:cardBackgroundColor="#ffffffff" card_view:cardCornerRadius="5.0dp"
+  xmlns:card_view="http://schemas.android.com/apk/res-auto" xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_margin="10.0dp">
+        <TextView android:textStyle="bold" android:textColor="#ff393846" android:id="@id/tv_title" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+        <View android:background="#88000000" android:layout_width="match_parent" android:layout_height="1.0px" />
+        <TextView android:textColor="#ff393846" android:id="@id/tv_pesan" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+        <TextView android:textStyle="bold" android:textColor="#ff393846" android:id="@id/tv_tgl" android:layout_width="match_parent" android:layout_height="wrap_content" />
+    </LinearLayout>
+</androidx.cardview.widget.CardView>

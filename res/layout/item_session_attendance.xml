@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView android:layout_width="match_parent" android:layout_height="wrap_content" ns0:cardBackgroundColor="#00000000" ns0:cardCornerRadius="22.0dp" ns0:cardElevation="0.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:ns0="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:orientation="vertical" android:background="@drawable/glass_card" android:padding="10.0dp" android:layout_width="match_parent" android:layout_height="match_parent">
+        <tag android:value="glass_card" android:id="@id/cust_tag" />
+        <TextView android:id="@id/textViewSessionid" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="-" />
+        <TextView android:id="@id/textViewAttendanceid" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="-" />
+        <TextView android:id="@id/textViewStatus" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="-" />
+        <TextView android:textSize="16.0dp" android:textStyle="bold" android:id="@id/textViewDescription" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="-" />
+        <TextView android:id="@id/textViewStarttime" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="-" />
+        <TextView android:id="@id/textViewEndTime" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="-" />
+        <TextView android:id="@id/textViewMessage" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="-" />
+        <TextView android:id="@id/textViewAcronym" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="-" />
+        <TextView android:id="@id/textViewStatusdescription" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="-" />
+        <TextView android:id="@id/textViewTakenby" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="10.0dp" android:text="-" />
+        <TextView android:id="@id/textViewTimetaken" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="-" />
+        <TextView android:textSize="18.0dp" android:textStyle="bold" android:textColor="@color/colorBlueDark" android:gravity="center" android:layout_gravity="center" android:id="@id/textviewPresensi" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Presensi" />
+    </LinearLayout>
+</androidx.cardview.widget.CardView>

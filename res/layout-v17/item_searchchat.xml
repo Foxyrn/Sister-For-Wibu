@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_margin="10.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <TextView android:id="@id/idpersonal" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="TextView" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintHorizontal_bias="0.5" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" />
+    <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="match_parent">
+        <TextView android:textSize="15.0sp" android:textColor="@android:color/white" android:gravity="center" android:id="@id/mark" android:background="@drawable/rounded_textview" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="8.0dp" android:layout_marginTop="18.0dp" android:layout_marginBottom="15.0dp" android:text="H" android:layout_marginStart="10.0dp" />
+        <LinearLayout android:orientation="vertical" android:layout_width="506.0dp" android:layout_height="match_parent" android:layout_weight="1.0">
+            <TextView android:textSize="15.0sp" android:textStyle="bold" android:id="@id/nama" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="8.0dp" android:layout_marginTop="10.0dp" android:layout_marginBottom="10.0dp" android:text="TextView" android:fontFamily="@font/roboto" />
+            <TextView android:textSize="12.0sp" android:id="@id/nim" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="8.0dp" android:layout_marginBottom="13.0dp" android:text="TextView" android:singleLine="true" android:fontFamily="@font/roboto" />
+            <View android:background="#ffe9e7e7" android:layout_width="match_parent" android:layout_height="1.0dp" android:layout_marginLeft="8.0dp" />
+        </LinearLayout>
+    </LinearLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

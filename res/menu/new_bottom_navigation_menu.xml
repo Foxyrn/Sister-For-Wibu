@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <item android:icon="@drawable/ic_home" android:id="@id/nav_home" android:title="Home" />
+    <item android:icon="@drawable/ic_chat" android:id="@id/nav_chat" android:title="Chat" />
+    <item android:icon="@drawable/ic_akun" android:id="@id/nav_akun" android:title="Akun" />
+</menu>

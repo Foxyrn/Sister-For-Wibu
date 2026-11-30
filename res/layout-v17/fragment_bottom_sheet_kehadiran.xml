@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:orientation="vertical" android:id="@id/bottom_sheet" android:layout_width="match_parent" android:layout_height="wrap_content" app:behavior_hideable="false" app:behavior_peekHeight="60.0dp" app:layout_behavior="com.google.android.material.bottomsheet.BottomSheetBehavior"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:orientation="vertical" android:background="@drawable/rounded_sheetdialog_kehadiran" android:padding="10.0dp" android:layout_width="match_parent" android:layout_height="200.0dp">
+        <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_weight="1.0">
+            <TextView android:textSize="17.0dp" android:textStyle="bold" android:textColor="#ff1565c0" android:layout_gravity="center_vertical" android:id="@id/textView8" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="10.0dp" android:layout_marginBottom="10.0dp" android:text="Cari Kehadiran Berdasarkan" android:layout_weight="1.0" />
+            <ImageView android:layout_gravity="right|center" android:id="@id/image_filter" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/ic_search" android:foregroundGravity="right" />
+        </LinearLayout>
+        <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="70.0dp" android:layout_marginTop="10.0dp">
+            <androidx.constraintlayout.widget.ConstraintLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginRight="5.0dp" android:layout_weight="1.0">
+                <LinearLayout android:orientation="vertical" android:id="@id/linearLayout4" android:background="@drawable/kehadiran_stroke" android:layout_width="match_parent" android:layout_height="50.0dp" android:layout_marginTop="15.0dp" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintHorizontal_bias="0.5" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="@id/textView6">
+                    <Spinner android:id="@id/s_thnakademik" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_weight="1.0" />
+                </LinearLayout>
+                <TextView android:textColor="#ff1565c0" android:layout_gravity="center" android:id="@id/textView6" android:background="@drawable/kehadiran_text_spiner" android:paddingLeft="5.0dp" android:paddingRight="5.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="8.0dp" android:text="Tahun Akademik" android:layout_marginStart="8.0dp" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" />
+            </androidx.constraintlayout.widget.ConstraintLayout>
+            <androidx.constraintlayout.widget.ConstraintLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginLeft="5.0dp" android:layout_weight="1.0">
+                <LinearLayout android:orientation="vertical" android:background="@drawable/kehadiran_stroke" android:layout_width="match_parent" android:layout_height="50.0dp" android:layout_marginTop="15.0dp" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintHorizontal_bias="0.5" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="@id/textView7">
+                    <Spinner android:id="@id/s_semester" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_weight="1.0" />
+                </LinearLayout>
+                <TextView android:textColor="#ff1565c0" android:layout_gravity="center" android:id="@id/textView7" android:background="@drawable/kehadiran_text_spiner" android:paddingLeft="5.0dp" android:paddingRight="5.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="8.0dp" android:text="Semester" android:layout_marginStart="8.0dp" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" />
+            </androidx.constraintlayout.widget.ConstraintLayout>
+        </LinearLayout>
+        <Button android:textColor="#ffffffff" android:id="@id/s_submit" android:background="@drawable/kehadiran_button_background" android:layout_width="match_parent" android:layout_height="40.0dp" android:layout_marginTop="10.0dp" android:text="Cari" android:textAllCaps="false" />
+    </LinearLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

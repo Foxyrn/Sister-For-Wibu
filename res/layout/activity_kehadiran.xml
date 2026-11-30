@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.coordinatorlayout.widget.CoordinatorLayout android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <View android:layout_gravity="bottom" android:id="@id/view9" android:background="@drawable/rounded_sheetdialog_kehadiran_blue" android:layout_width="wrap_content" android:layout_height="62.0dp" />
+    <androidx.recyclerview.widget.RecyclerView android:id="@id/recyclerview_kehadiran_semua" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginBottom="65.0dp" />
+    <include layout="@layout/fragment_bottom_sheet_kehadiran" />
+    <ImageView android:id="@id/image_no_data" android:layout_width="wrap_content" android:layout_height="wrap_content" app:layout_anchor="@id/recyclerview_kehadiran_semua" app:layout_anchorGravity="center" app:srcCompat="@drawable/ic_no_data" />
+</androidx.coordinatorlayout.widget.CoordinatorLayout>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.cardview.widget.CardView android:layout_width="match_parent" android:layout_height="250.0dp" android:layout_marginLeft="24.0dp" android:layout_marginRight="24.0dp" android:layout_marginStart="24.0dp" android:layout_marginEnd="24.0dp" app:cardBackgroundColor="#00000000" app:cardCornerRadius="22.0dp" app:cardElevation="0.0dp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintHorizontal_bias="0.5" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent">
+        <LinearLayout android:gravity="center" android:orientation="vertical" android:background="@drawable/glass_card" android:layout_width="match_parent" android:layout_height="match_parent">
+            <tag android:value="glass_card" android:id="@id/cust_tag" />
+            <ImageView android:layout_gravity="center_horizontal" android:id="@id/scan_esign" android:padding="10.0dp" android:layout_width="155.0dp" android:layout_height="155.0dp" android:adjustViewBounds="true" app:srcCompat="@drawable/ic_qr_code" />
+            <TextView android:gravity="center" android:id="@id/label_scan_esign" android:padding="8.0dp" android:layout_width="match_parent" android:layout_height="50.0dp" android:text="Tap untuk scan QRcode E-Signature" app:autoSizeTextType="uniform" />
+        </LinearLayout>
+    </androidx.cardview.widget.CardView>
+</androidx.constraintlayout.widget.ConstraintLayout>

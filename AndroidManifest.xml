@@ -1,0 +1,175 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android" android:compileSdkVersion="32" android:compileSdkVersionCodename="13" package="com.fana.sisterforstuunej" platformBuildVersionCode="32" platformBuildVersionName="13">
+    <supports-screens android:anyDensity="true" android:largeScreens="true" android:normalScreens="true" android:resizeable="true" android:smallScreens="true"/>
+    <uses-feature android:name="android.hardware.camera"/>
+    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION"/>
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE"/>
+    <uses-permission android:name="android.permission.ACCESS_WIFI_STATE"/>
+    <uses-permission android:name="android.permission.CHANGE_WIFI_STATE"/>
+    <uses-permission android:name="android.permission.CHANGE_NETWORK_STATE"/>
+    <uses-permission android:name="android.permission.INTERNET"/>
+    <uses-permission android:name="android.permission.CAMERA"/>
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS"/>
+    <uses-permission android:name="android.permission.USE_FULL_SCREEN_INTENT"/>
+    <uses-permission android:name="android.permission.ACCESS_BACKGROUND_LOCATION"/>
+    <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED"/>
+    <uses-permission android:name="android.permission.READ_PHONE_STATE"/>
+    <uses-permission android:name="android.permission.VIBRATE"/>
+    <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION"/>
+    <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE"/>
+    <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE"/>
+    <uses-permission android:name="android.permission.USE_BIOMETRIC"/>
+    <uses-permission android:name="android.permission.USE_FINGERPRINT"/>
+    <uses-feature android:glEsVersion="0x20000" android:required="true"/>
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE"/>
+    <uses-permission android:name="android.permission.WAKE_LOCK"/>
+    <uses-permission android:name="com.google.android.finsky.permission.BIND_GET_INSTALL_REFERRER_SERVICE"/>
+    <uses-permission android:name="com.google.android.c2dm.permission.RECEIVE"/>
+    <uses-permission android:name="android.permission.SCHEDULE_EXACT_ALARM"/>
+    <application android:allowBackup="true" android:appComponentFactory="androidx.core.app.CoreComponentFactory" android:icon="@mipmap/ic_launcher" android:label="@string/app_name" android:largeHeap="true" android:name="com.unej.sisterforstudent.config.util.App" android:requestLegacyExternalStorage="true" android:roundIcon="@mipmap/ic_launcher_round" android:supportsRtl="true" android:theme="@style/AppTheme" android:usesCleartextTraffic="true">
+        <activity android:exported="false" android:label="Monitoring MBKM" android:name="com.unej.sisterforstudent.activity.MonitoringMbkm.MonitoringMbkm" android:parentActivityName="com.unej.sisterforstudent.main.HomeMain"/>
+        <activity android:exported="false" android:label="Pilih File QRCode" android:name="com.unej.sisterforstudent.config.camera.ScanFromFile" android:parentActivityName="com.unej.sisterforstudent.activity.Presensi.PresensiMain"/>
+        <activity android:label="Presensi Magang" android:name="com.unej.sisterforstudent.activity.PresensiMagang.PresensiMagang"/>
+        <activity android:label="@string/title_activity_maps_presensi" android:name="com.unej.sisterforstudent.activity.Presensi.MapsPresensi"/>
+        <activity android:label="Map" android:name="com.unej.sisterforstudent.activity.Presensi.MapsActivity"/>
+        <activity android:label="E-Signature" android:name="com.unej.sisterforstudent.activity.EsignatureActivity.ESignature" android:parentActivityName="com.unej.sisterforstudent.main.HomeMain"/>
+        <activity android:label="Link Materi Perkuliahan" android:name="com.unej.sisterforstudent.activity.Materi" android:parentActivityName="com.unej.sisterforstudent.main.HomeMain"/>
+        <activity android:label="Jadwal Zoom" android:name="com.unej.sisterforstudent.activity.JadwalZoom" android:parentActivityName="com.unej.sisterforstudent.main.HomeMain"/>
+        <activity android:name="com.unej.sisterforstudent.main.chat.group.GroupMessage" android:theme="@style/TextInputLayout"/>
+        <activity android:label="@string/page_create_group" android:name="com.unej.sisterforstudent.main.chat.group.BuatGroup" android:parentActivityName="com.unej.sisterforstudent.main.chat.search.SearchUser" android:theme="@style/TextInputLayout"/>
+        <activity android:label="@string/page_add_member" android:launchMode="singleTop" android:name="com.unej.sisterforstudent.main.chat.group.AddMemberGroup"/>
+        <activity android:label="@string/page_search_user" android:launchMode="singleInstance" android:name="com.unej.sisterforstudent.main.chat.search.SearchUser" android:parentActivityName="com.unej.sisterforstudent.main.chat.Chat"/>
+        <activity android:launchMode="singleTop" android:name="com.unej.sisterforstudent.main.chat.messager.Messager"/>
+        <activity android:label="Pengaturan" android:name="com.unej.sisterforstudent.main.chat.chat_setting.LingkupChat" android:parentActivityName="com.unej.sisterforstudent.main.chat.Chat"/>
+        <activity android:label="@string/page_chats" android:name="com.unej.sisterforstudent.main.chat.Chat"/>
+        <activity android:label="Session Attendance" android:name="com.unej.sisterforstudent.activity.ElearningActivity.ElearningAttendance" android:parentActivityName="com.unej.sisterforstudent.activity.ElearningActivity.ElearningDetail"/>
+        <activity android:label="@string/page_detail_survey" android:name="com.unej.sisterforstudent.activity.survey.DetailSurvey" android:parentActivityName="com.unej.sisterforstudent.activity.survey.Survey"/>
+        <activity android:label="@string/page_survey" android:name="com.unej.sisterforstudent.activity.survey.Survey" android:parentActivityName="com.unej.sisterforstudent.main.HomeMain"/>
+        <activity android:label="Klinik" android:name="com.unej.sisterforstudent.activity.Klinik" android:parentActivityName="com.unej.sisterforstudent.main.HomeMain"/>
+        <activity android:label="Informasi Library" android:name="com.unej.sisterforstudent.activity.LibraryActivity.Informasi" android:parentActivityName="com.unej.sisterforstudent.activity.LibraryActivity.Library"/>
+        <activity android:label="@string/page_history_usulan_buku" android:name="com.unej.sisterforstudent.activity.LibraryActivity.HistoryUsulanBuku" android:parentActivityName="com.unej.sisterforstudent.activity.LibraryActivity.UsulanBuku"/>
+        <activity android:label="@string/page_usulan" android:name="com.unej.sisterforstudent.activity.LibraryActivity.UsulanBuku" android:parentActivityName="com.unej.sisterforstudent.activity.LibraryActivity.Library"/>
+        <activity android:label="@string/page_kritik_saran" android:name="com.unej.sisterforstudent.activity.LibraryActivity.KritikSaran" android:parentActivityName="com.unej.sisterforstudent.activity.LibraryActivity.Library"/>
+        <activity android:label="@string/page_list_reservation" android:name="com.unej.sisterforstudent.activity.LibraryActivity.ListReservation" android:parentActivityName="com.unej.sisterforstudent.activity.LibraryActivity.Library"/>
+        <activity android:label="@string/page_detail_buku" android:name="com.unej.sisterforstudent.activity.LibraryActivity.LibraryDetail_Book"/>
+        <activity android:label="@string/page_search_book" android:name="com.unej.sisterforstudent.activity.LibraryActivity.LibrarySearchBook" android:parentActivityName="com.unej.sisterforstudent.activity.LibraryActivity.Library"/>
+        <activity android:label="@string/page_library" android:name="com.unej.sisterforstudent.activity.LibraryActivity.Library" android:parentActivityName="com.unej.sisterforstudent.main.HomeMain"/>
+        <activity android:name="com.unej.sisterforstudent.activity.CameraLogin"/>
+        <activity android:name="com.unej.sisterforstudent.main.AkunMain" android:theme="@style/NoTrans"/>
+        <activity android:name="com.unej.sisterforstudent.main.HomeMain" android:theme="@style/NoTrans"/>
+        <activity android:name="com.unej.sisterforstudent.activity.CameraPresensi"/>
+        <activity android:exported="true" android:name="com.unej.sisterforstudent.activity.SplashScreen" android:screenOrientation="fullSensor">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.LAUNCHER"/>
+            </intent-filter>
+        </activity>
+        <activity android:name="com.unej.sisterforstudent.activity.EventActivity.DetailEventOrmawa"/>
+        <activity android:label="@string/page_detail_ormawa" android:name="com.unej.sisterforstudent.activity.EventActivity.DetailEventHumas"/>
+        <activity android:name="com.unej.sisterforstudent.activity.WebViewActivity"/>
+        <activity android:label="@string/page_jadwal" android:name="com.unej.sisterforstudent.activity.Jadwal" android:parentActivityName="com.unej.sisterforstudent.main.HomeMain"/>
+        <activity android:label="@string/page_panduan" android:name="com.unej.sisterforstudent.activity.PaymentActivity.DetailPanduan"/>
+        <activity android:label="@string/page_metode_pembayaran" android:name="com.unej.sisterforstudent.activity.PaymentActivity.MetodePembayaran"/>
+        <activity android:label="@string/page_daftar_bank" android:name="com.unej.sisterforstudent.activity.PaymentActivity.PanduanPembayaran" android:parentActivityName="com.unej.sisterforstudent.activity.PaymentActivity.Payment"/>
+        <activity android:label="@string/page_kehadiran" android:name="com.unej.sisterforstudent.activity.KehadiranActivity.Kehadiran" android:parentActivityName="com.unej.sisterforstudent.main.HomeMain"/>
+        <activity android:label="@string/page_kuisioner" android:name="com.unej.sisterforstudent.activity.Kuisioner" android:parentActivityName="com.unej.sisterforstudent.main.HomeMain"/>
+        <activity android:label="@string/page_kuisioner" android:name="com.unej.sisterforstudent.activity.Detail_Kuisioner" android:parentActivityName="com.unej.sisterforstudent.activity.Kuisioner"/>
+        <activity android:label="@string/page_beasiswa" android:name="com.unej.sisterforstudent.activity.Beasiswa" android:parentActivityName="com.unej.sisterforstudent.main.HomeMain"/>
+        <activity android:label="@string/page_ormawa" android:name="com.unej.sisterforstudent.activity.EventActivity.Event" android:parentActivityName="com.unej.sisterforstudent.main.HomeMain"/>
+        <activity android:label="@string/page_pilih_kelas" android:name="com.unej.sisterforstudent.activity.DetailKelas" android:parentActivityName="com.unej.sisterforstudent.activity.DataBaru"/>
+        <activity android:label="@string/page_pilih_matkul" android:name="com.unej.sisterforstudent.activity.DataBaru" android:parentActivityName="com.unej.sisterforstudent.activity.RencanaStudi"/>
+        <activity android:label="@string/page_telegram" android:name="com.unej.sisterforstudent.activity.Telegram" android:parentActivityName="com.unej.sisterforstudent.main.HomeMain"/>
+        <activity android:label="Detail Kehadiran" android:name="com.unej.sisterforstudent.activity.KehadiranActivity.Detail" android:parentActivityName="com.unej.sisterforstudent.activity.KehadiranActivity.Kehadiran"/>
+        <activity android:label="@string/page_ganti_password" android:name="com.unej.sisterforstudent.activity.GantiPassword" android:parentActivityName="com.unej.sisterforstudent.main.HomeMain"/>
+        <activity android:label="@string/page_about" android:name="com.unej.sisterforstudent.activity.About" android:parentActivityName="com.unej.sisterforstudent.main.HomeMain"/>
+        <activity android:label="@string/page_cek_kuota" android:name="com.unej.sisterforstudent.activity.CekKuota" android:parentActivityName="com.unej.sisterforstudent.main.HomeMain"/>
+        <activity android:label="@string/page_payment" android:name="com.unej.sisterforstudent.activity.PaymentActivity.Payment" android:parentActivityName="com.unej.sisterforstudent.main.HomeMain"/>
+        <activity android:label="@string/page_transkrip" android:name="com.unej.sisterforstudent.activity.Transkrip" android:parentActivityName="com.unej.sisterforstudent.main.HomeMain"/>
+        <activity android:label="@string/page_hasil_studi" android:name="com.unej.sisterforstudent.activity.HasilStudi" android:parentActivityName="com.unej.sisterforstudent.main.HomeMain"/>
+        <activity android:label="@string/page_dosen_wali" android:name="com.unej.sisterforstudent.activity.DosenWali" android:parentActivityName="com.unej.sisterforstudent.activity.RencanaStudi"/>
+        <activity android:label="@string/page_rencana_studi" android:name="com.unej.sisterforstudent.activity.RencanaStudi" android:parentActivityName="com.unej.sisterforstudent.main.HomeMain"/>
+        <activity android:label="@string/page_statistik" android:name="com.unej.sisterforstudent.activity.Statistik" android:parentActivityName="com.unej.sisterforstudent.main.HomeMain"/>
+        <activity android:label="@string/page_notifikasi" android:name="com.unej.sisterforstudent.activity.Notifikasi" android:parentActivityName="com.unej.sisterforstudent.main.HomeMain"/>
+        <activity android:label="MMP" android:launchMode="singleTop" android:name="com.unej.sisterforstudent.activity.ElearningActivity.Elearning" android:parentActivityName="com.unej.sisterforstudent.main.HomeMain"/>
+        <activity android:label="E-learning Detail" android:launchMode="singleTop" android:name="com.unej.sisterforstudent.activity.ElearningActivity.ElearningDetail" android:parentActivityName="com.unej.sisterforstudent.activity.ElearningActivity.Elearning"/>
+        <activity android:label="UC3" android:name="com.unej.sisterforstudent.activity.Helpdesk" android:parentActivityName="com.unej.sisterforstudent.main.HomeMain"/>
+        <activity android:label="Detail Aduan" android:name="com.unej.sisterforstudent.activity.AduanDetail" android:parentActivityName="com.unej.sisterforstudent.activity.Helpdesk"/>
+        <activity android:label="Buat Aduan Baru" android:name="com.unej.sisterforstudent.activity.AduanBaru" android:parentActivityName="com.unej.sisterforstudent.activity.Helpdesk"/>
+        <activity android:name="com.unej.sisterforstudent.activity.Login" android:screenOrientation="portrait"/>
+        <activity android:launchMode="singleTop" android:name="com.unej.sisterforstudent.main.MainActivity" android:screenOrientation="portrait"/>
+        <activity android:label="Presensi" android:name="com.unej.sisterforstudent.activity.Presensi.PresensiMain" android:parentActivityName="com.unej.sisterforstudent.main.HomeMain" android:screenOrientation="portrait" android:theme="@style/AppTheme"/>
+        <activity android:exported="false" android:label="Auto Presensi" android:name="com.unej.sisterforstudent.activity.Presensi.AutoPresensiActivity" android:parentActivityName="com.unej.sisterforstudent.main.HomeMain" android:screenOrientation="portrait"/>
+        <receiver android:exported="false" android:name="com.unej.sisterforstudent.activity.Presensi.AutoPresensiReceiver"/>
+        <activity android:excludeFromRecents="true" android:exported="false" android:name="com.unej.sisterforstudent.activity.Presensi.AutoPresensiRunActivity" android:theme="@android:style/Theme.Holo.Light.NoActionBar"/>
+        <service android:exported="false" android:foregroundServiceType="location" android:name="com.unej.sisterforstudent.activity.Presensi.AutoPresensiService"/>
+        <receiver android:exported="true" android:name="com.unej.sisterforstudent.activity.Presensi.AutoPresensiBootReceiver">
+            <intent-filter>
+                <action android:name="android.intent.action.BOOT_COMPLETED"/>
+                <action android:name="android.intent.action.MY_PACKAGE_REPLACED"/>
+            </intent-filter>
+        </receiver>
+        <meta-data android:name="com.google.android.geo.API_KEY" android:value="@string/google_maps_key"/>
+        <activity android:label="Scan QrCode" android:name="com.unej.sisterforstudent.activity.Presensi.CameraMain" android:parentActivityName="com.unej.sisterforstudent.activity.Presensi.PresensiMain"/>
+        <meta-data android:name="com.google.android.gms.vision.DEPENDENCIES" android:value="barcode"/>
+        <meta-data android:name="preloaded_fonts" android:resource="@array/preloaded_fonts"/>
+        <meta-data android:name="com.google.firebase.messaging.default_notification_icon" android:resource="@drawable/ic_small_notif_logo"/>
+        <provider android:authorities="com.unej.sisterforstudent.fileproviderlppf" android:exported="false" android:grantUriPermissions="true" android:name="androidx.core.content.FileProvider">
+            <meta-data android:name="android.support.FILE_PROVIDER_PATHS" android:resource="@xml/filepaths"/>
+        </provider>
+        <service android:name="com.unej.sisterforstudent.config.geo.GeoLocationServices"/>
+        <service android:exported="true" android:name="com.unej.sisterforstudent.config.util.MyFirebaseMessagingService">
+            <intent-filter>
+                <action android:name="com.google.firebase.MESSAGING_EVENT"/>
+            </intent-filter>
+        </service>
+        <receiver android:exported="true" android:name="com.unej.sisterforstudent.activity.widget.NewAppWidget">
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_UPDATE"/>
+            </intent-filter>
+            <meta-data android:name="android.appwidget.provider" android:resource="@xml/new_app_widget_info"/>
+        </receiver>
+        <service android:exported="true" android:name="com.google.firebase.messaging.FirebaseMessagingService">
+            <intent-filter android:priority="-500">
+                <action android:name="com.google.firebase.MESSAGING_EVENT"/>
+            </intent-filter>
+        </service>
+        <service android:directBootAware="true" android:exported="false" android:name="androidx.room.MultiInstanceInvalidationService"/>
+        <uses-library android:name="org.apache.http.legacy" android:required="false"/>
+        <activity android:enabled="false" android:exported="false" android:launchMode="singleInstance" android:name="com.google.android.play.core.missingsplits.PlayCoreMissingSplitsActivity" android:process=":playcore_missing_splits_activity" android:stateNotNeeded="true"/>
+        <activity android:exported="false" android:name="com.google.android.play.core.common.PlayCoreDialogWrapperActivity" android:stateNotNeeded="true" android:theme="@style/Theme.PlayCore.Transparent"/>
+        <service android:enabled="false" android:exported="true" android:name="com.google.android.play.core.assetpacks.AssetPackExtractionService">
+            <meta-data android:name="com.google.android.play.core.assetpacks.versionCode" android:value="11003"/>
+        </service>
+        <service android:enabled="false" android:exported="false" android:name="com.google.android.play.core.assetpacks.ExtractionForegroundService"/>
+        <receiver android:enabled="true" android:exported="false" android:name="com.google.android.gms.measurement.AppMeasurementReceiver"/>
+        <receiver android:enabled="true" android:exported="true" android:name="com.google.android.gms.measurement.AppMeasurementInstallReferrerReceiver" android:permission="android.permission.INSTALL_PACKAGES">
+            <intent-filter>
+                <action android:name="com.android.vending.INSTALL_REFERRER"/>
+            </intent-filter>
+        </receiver>
+        <service android:enabled="true" android:exported="false" android:name="com.google.android.gms.measurement.AppMeasurementService"/>
+        <service android:enabled="true" android:exported="false" android:name="com.google.android.gms.measurement.AppMeasurementJobService" android:permission="android.permission.BIND_JOB_SERVICE"/>
+        <service android:exported="false" android:name="com.google.firebase.components.ComponentDiscoveryService">
+            <meta-data android:name="com.google.firebase.components:com.google.firebase.iid.Registrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+        </service>
+        <receiver android:exported="true" android:name="com.google.firebase.iid.FirebaseInstanceIdReceiver" android:permission="com.google.android.c2dm.permission.SEND">
+            <intent-filter>
+                <action android:name="com.google.android.c2dm.intent.RECEIVE"/>
+            </intent-filter>
+        </receiver>
+        <service android:exported="true" android:name="com.google.firebase.iid.FirebaseInstanceIdService">
+            <intent-filter android:priority="-500">
+                <action android:name="com.google.firebase.INSTANCE_ID_EVENT"/>
+            </intent-filter>
+        </service>
+        <activity android:exported="false" android:name="com.google.android.gms.common.api.GoogleApiActivity" android:theme="@android:style/Theme.Translucent.NoTitleBar"/>
+        <provider android:authorities="com.unej.sisterforstudent.firebaseinitproviderlppf" android:exported="false" android:initOrder="100" android:name="com.google.firebase.provider.FirebaseInitProvider"/>
+        <meta-data android:name="com.google.android.gms.version" android:value="@integer/google_play_services_version"/>
+        <meta-data android:name="com.android.dynamic.apk.fused.modules" android:value="base"/>
+        <meta-data android:name="com.android.stamp.source" android:value="https://play.google.com/store"/>
+        <meta-data android:name="com.android.stamp.type" android:value="STAMP_TYPE_STANDALONE_APK"/>
+        <meta-data android:name="com.android.vending.splits" android:resource="@xml/splits0"/>
+        <meta-data android:name="com.android.vending.derived.apk.id" android:value="17"/>
+        <activity android:label="Customize appearance" android:name="com.unej.sisterforstudent.cust.CustomizeActivity" android:parentActivityName="com.unej.sisterforstudent.main.AkunMain"/>
+    </application>
+</manifest>

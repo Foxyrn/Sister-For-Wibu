@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:fitsSystemWindows="true" android:layout_width="match_parent" android:layout_height="wrap_content" app:behavior_hideable="true" app:behavior_peekHeight="90.0dp" app:layout_behavior="android.support.design.widget.BottomSheetBehavior"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <TextView android:textSize="15.0sp" android:textColor="@color/colorBackground" android:gravity="center" android:id="@id/textView12" android:background="@drawable/rounded_button_blue" android:padding="8.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_margin="10.0dp" android:text="Semua Layanan" app:fontFamily="@font/roboto_medium" />
+    <androidx.recyclerview.widget.RecyclerView android:id="@id/rc_menu_more_satu" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8.0dp" />
+    <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="10.0dp" android:layout_marginRight="10.0dp">
+        <View android:id="@id/view4" android:background="#ff8f8f8f" android:layout_width="match_parent" android:layout_height="3.0px" android:layout_margin="10.0dp" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintHorizontal_bias="0.5" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/tv_matkul" />
+    </LinearLayout>
+    <androidx.recyclerview.widget.RecyclerView android:id="@id/rc_menu_more_dua" android:layout_width="match_parent" android:layout_height="wrap_content" />
+    <TextView android:textSize="15.0sp" android:typeface="sans" android:textColor="@color/colorBackground" android:gravity="center" android:layout_gravity="center" android:id="@id/tv_tutup_dialog" android:background="@drawable/rounded_button_red" android:padding="5.0dp" android:visibility="invisible" android:layout_width="150.0dp" android:layout_height="10.0dp" android:layout_margin="8.0dp" android:text="Tutup" app:fontFamily="@font/roboto_medium" />
+</LinearLayout>

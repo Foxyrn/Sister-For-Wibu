@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_margin="10.0dp" app:cardBackgroundColor="#00000000" app:cardCornerRadius="22.0dp" app:cardElevation="0.0dp" app:cardMaxElevation="10.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.constraintlayout.widget.ConstraintLayout android:background="@drawable/glass_card" android:layout_width="match_parent" android:layout_height="match_parent">
+        <tag android:value="glass_card" android:id="@id/cust_tag" />
+        <TextView android:id="@id/tv_idkelas_krs" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="TextView" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintHorizontal_bias="0.5" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" />
+        <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent">
+            <LinearLayout android:orientation="horizontal" android:background="@drawable/background_header_text_kehadiran" android:layout_width="match_parent" android:layout_height="wrap_content">
+                <TextView android:textSize="15.0sp" android:textColor="@color/colorBackground" android:gravity="center" android:id="@id/tv_kdmatkul" android:padding="4.0dp" android:layout_width="175.0dp" android:layout_height="27.0dp" android:layout_margin="3.0dp" android:text="-" android:layout_weight="1.0" app:fontFamily="@font/roboto_medium" />
+                <TextView android:textSize="15.0sp" android:textColor="@color/colorBackground" android:id="@id/tv_matkul" android:padding="4.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_margin="3.0dp" android:text="-" android:layout_weight="1.0" app:fontFamily="@font/roboto_medium" />
+            </LinearLayout>
+            <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_margin="4.0dp">
+                <TextView android:textSize="14.0sp" android:textColor="@color/colorPrimary" android:layout_gravity="center" android:id="@id/tv_kegiatan" android:padding="4.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="-" android:layout_weight="1.0" app:fontFamily="@font/roboto" />
+                <TextView android:textSize="14.0sp" android:textColor="@color/colorPrimary" android:gravity="center" android:layout_gravity="center" android:id="@id/tv_kelas" android:padding="4.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="-" android:layout_weight="1.0" app:fontFamily="@font/roboto" />
+                <TextView android:textSize="14.0sp" android:textColor="@color/colorPrimary" android:gravity="center" android:layout_gravity="center" android:id="@id/tv_sks_krs" android:padding="4.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="-" android:layout_weight="1.0" app:fontFamily="@font/roboto" />
+                <ImageView android:layout_gravity="center" android:id="@id/btn_action" android:padding="5.0dp" android:layout_width="match_parent" android:layout_height="30.0dp" android:src="@drawable/ic_delete" android:layout_weight="1.0" />
+            </LinearLayout>
+            <LinearLayout android:orientation="horizontal" android:id="@id/linermasterbkp" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_margin="4.0dp">
+                <TextView android:textStyle="bold" android:textColor="#ff0288d1" android:layout_gravity="center" android:id="@id/tv_kode_huruf" android:paddingLeft="6.0dp" android:paddingTop="4.0dp" android:paddingRight="4.0dp" android:paddingBottom="4.0dp" android:visibility="visible" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_weight="1.0" />
+                <TextView android:textStyle="bold" android:textColor="#fff57c00" android:layout_gravity="center" android:id="@id/tv_master_bkp" android:padding="4.0dp" android:visibility="visible" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_weight="1.0" />
+            </LinearLayout>
+        </LinearLayout>
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</androidx.cardview.widget.CardView>

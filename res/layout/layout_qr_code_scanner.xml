@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_width="match_parent" android:layout_height="match_parent" android:layout_centerHorizontal="true"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <FrameLayout android:id="@id/qr_code_fl_scanner" android:layout_width="250.0dp" android:layout_height="250.0dp" android:layout_marginTop="80.0dp" android:layout_centerHorizontal="true" />
+</RelativeLayout>

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="8.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.cardview.widget.CardView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="8.0dp" app:cardBackgroundColor="#00000000" app:cardCornerRadius="22.0dp" app:cardElevation="0.0dp" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent">
+        <LinearLayout android:orientation="vertical" android:background="@drawable/stroke_linear_elearning_detail" android:padding="5.0dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_weight="1.0">
+                <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_weight="1.0">
+                    <TextView android:textSize="15.0dp" android:textStyle="bold" android:id="@id/textViewDisplayname" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="4.0dp" android:layout_marginTop="5.0dp" android:text="TextView" />
+                    <TextView android:id="@id/textViewFilename" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="4.0dp" android:layout_marginTop="5.0dp" android:text="TextView" android:layout_weight="1.0" />
+                    <TextView android:id="@id/textViewAuthor" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="4.0dp" android:layout_marginTop="5.0dp" android:layout_marginBottom="5.0dp" android:text="TextView" />
+                </LinearLayout>
+                <ImageView android:layout_gravity="center" android:id="@id/imageViewDownload" android:layout_width="30.0dp" android:layout_height="match_parent" android:layout_marginRight="3.0dp" android:src="@drawable/download_android_icon" />
+            </LinearLayout>
+            <TextView android:id="@id/textViewFiletype" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="TextView" />
+            <TextView android:id="@id/textViewFileurl" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="TextView" />
+        </LinearLayout>
+    </androidx.cardview.widget.CardView>
+</androidx.constraintlayout.widget.ConstraintLayout>

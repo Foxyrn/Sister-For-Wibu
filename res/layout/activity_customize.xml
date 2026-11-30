@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView android:layout_width="match_parent" android:layout_height="match_parent" android:fillViewport="true"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="vertical" android:padding="16.0dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <TextView android:textSize="22.0sp" android:textStyle="bold" android:textColor="@color/colorPrimary" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="12.0dp" android:text="Ganti background SFS" />
+        <LinearLayout android:orientation="vertical" android:background="@drawable/glass_card" android:padding="16.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="12.0dp">
+            <tag android:value="glass_card" android:id="@id/cust_tag" />
+            <TextView android:textSize="16.0sp" android:textStyle="bold" android:textColor="@color/colorPrimary" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="8.0dp" android:text="Wallpaper" />
+            <Button android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8.0dp" android:text="Choose from gallery" android:onClick="onPickWallpaper" android:textAllCaps="false" />
+            <Button android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Pakai Wallpaper Default" android:onClick="onResetWallpaper" android:textAllCaps="false" />
+            <TextView android:textSize="14.0sp" android:textStyle="normal" android:textColor="@color/colorPrimary" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="8.0dp" android:text="Kecerahan wallpaper" />
+            <SeekBar android:id="@id/sb_wall" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="4.0dp" android:max="100" />
+        </LinearLayout>
+        <LinearLayout android:orientation="vertical" android:background="@drawable/glass_card" android:padding="16.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="12.0dp">
+            <tag android:value="glass_card" android:id="@id/cust_tag" />
+            <TextView android:textSize="16.0sp" android:textStyle="bold" android:textColor="@color/colorPrimary" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="8.0dp" android:text="Glass" />
+            <TextView android:textSize="14.0sp" android:textStyle="normal" android:textColor="@color/colorPrimary" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="8.0dp" android:text="Ketipisan UI)" />
+            <SeekBar android:id="@id/sb_glass" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="4.0dp" android:max="100" />
+            <TextView android:textSize="14.0sp" android:textStyle="normal" android:textColor="@color/colorPrimary" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="8.0dp" android:text="warna accen (ga work, malas ngefix woylah)" />
+            <LinearLayout android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="8.0dp">
+                <View android:tag="default" android:background="@drawable/swatch_0" android:clickable="true" android:layout_width="40.0dp" android:layout_height="40.0dp" android:layout_marginRight="10.0dp" android:onClick="onAccent" />
+                <View android:tag="#FF14A3A0" android:background="@drawable/swatch_1" android:clickable="true" android:layout_width="40.0dp" android:layout_height="40.0dp" android:layout_marginRight="10.0dp" android:onClick="onAccent" />
+                <View android:tag="#FF7E57C2" android:background="@drawable/swatch_2" android:clickable="true" android:layout_width="40.0dp" android:layout_height="40.0dp" android:layout_marginRight="10.0dp" android:onClick="onAccent" />
+                <View android:tag="#FFE91E63" android:background="@drawable/swatch_3" android:clickable="true" android:layout_width="40.0dp" android:layout_height="40.0dp" android:layout_marginRight="10.0dp" android:onClick="onAccent" />
+                <View android:tag="#FFFB8C00" android:background="@drawable/swatch_4" android:clickable="true" android:layout_width="40.0dp" android:layout_height="40.0dp" android:layout_marginRight="10.0dp" android:onClick="onAccent" />
+                <View android:tag="#FF2E9E5B" android:background="@drawable/swatch_5" android:clickable="true" android:layout_width="40.0dp" android:layout_height="40.0dp" android:layout_marginRight="10.0dp" android:onClick="onAccent" />
+            </LinearLayout>
+        </LinearLayout>
+        <Button android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Kembali Ke Default" android:onClick="onResetAll" android:textAllCaps="false" />
+    </LinearLayout>
+</ScrollView>

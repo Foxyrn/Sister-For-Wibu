@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="10.0dp" android:layout_marginRight="10.0dp">
+        <TextView android:textSize="20.0sp" android:textColor="@color/colorPrimary" android:gravity="center" android:id="@id/tv_about" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="10.0dp" android:text="Sister For Wibu" />
+        <TextView android:textColor="@color/colorPrimary" android:gravity="center" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="10.0dp" android:text="Sister - Mobile Untuk Mahasiswa Universitas Jember" />
+        <TextView android:textColor="@color/colorPrimary" android:gravity="center" android:id="@id/tv_versi" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="10.0dp" android:text="Visit Israel sometimes" />
+        <ImageView android:id="@id/imageView3" android:layout_width="match_parent" android:layout_height="90.0dp" android:layout_marginTop="5.0dp" android:src="@mipmap/ic_launcher_round" />
+        <TextView android:textSize="14.0dp" android:textColor="@color/colorPrimary" android:gravity="center" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="40.0dp" android:text="Denis" />
+        <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <ImageView android:id="@id/imageView4" android:layout_width="match_parent" android:layout_height="90.0dp" android:layout_margin="10.0dp" android:src="@drawable/unej" />
+        </LinearLayout>
+        <TextView android:textColor="@color/colorPrimary" android:gravity="center" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Made by Denis" />
+        <TextView android:textColor="@color/colorPrimary" android:gravity="center" android:id="@id/tv_policy" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Privacy Policy" />
+    </LinearLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

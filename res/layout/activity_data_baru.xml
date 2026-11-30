@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <FrameLayout android:id="@id/frame_pilih_matkul" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginTop="56.0dp" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintHorizontal_bias="0.0" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/ll_main" />
+    <LinearLayout android:orientation="horizontal" android:id="@id/ll_main" android:layout_width="match_parent" android:layout_height="wrap_content" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintHorizontal_bias="0.5" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent">
+        <Button android:textColor="@color/colorBlue" android:id="@id/btn_prodi" android:background="@drawable/strokebutton_baru_krs" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_margin="2.0dp" android:text="Program Studi" android:layout_weight="1.0" android:textAllCaps="false" />
+        <Button android:textColor="@color/colorBlue" android:id="@id/btn_fakultas" android:background="@drawable/strokebutton_baru_krs" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_margin="2.0dp" android:text="Fakultas" android:layout_weight="1.0" android:textAllCaps="false" />
+        <Button android:textColor="@color/colorBlue" android:id="@id/btn_universitas" android:background="@drawable/strokebutton_baru_krs" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_margin="2.0dp" android:text="Universitas" android:layout_weight="1.0" android:textAllCaps="false" />
+        <Button android:textColor="@color/colorBlue" android:id="@id/btn_merdeka" android:background="@drawable/strokebutton_baru_krs" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_margin="2.0dp" android:text="Merdeka" android:layout_weight="1.0" android:textAllCaps="false" />
+    </LinearLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

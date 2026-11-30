@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@drawable/strokebutton_helpdesk" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="10.0dp" android:layout_marginTop="5.0dp" android:layout_marginRight="10.0dp" android:layout_marginBottom="5.0dp"
+  xmlns:card_view="http://schemas.android.com/apk/res-auto" xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textStyle="bold" android:textColor="@color/white" android:id="@id/txtNomorAduan" android:background="@drawable/rounded_item_helpdesk_backgroundtext" android:padding="5.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" card_view:fontFamily="@font/roboto" />
+    <TextView android:textColor="@color/colorPrimary" android:id="@id/txtTopikAduan" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_margin="5.0dp" card_view:fontFamily="@font/roboto" />
+    <TextView android:textColor="@color/colorPrimary" android:id="@id/txtSubjek" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_margin="5.0dp" card_view:fontFamily="@font/roboto" />
+    <TextView android:textColor="@color/colorPrimary" android:id="@id/txtDibuat" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_margin="5.0dp" card_view:fontFamily="@font/roboto" />
+    <TextView android:textColor="@color/colorPrimary" android:id="@id/txtUnitKerja" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_margin="5.0dp" card_view:fontFamily="@font/roboto" />
+    <TextView android:textColor="@color/colorPrimary" android:id="@id/txtTicketId" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_margin="5.0dp" card_view:fontFamily="@font/roboto" />
+</LinearLayout>

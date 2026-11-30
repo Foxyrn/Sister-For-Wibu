@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:orientation="horizontal" android:id="@id/hapus" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <ImageView android:layout_width="24.0dp" android:layout_height="24.0dp" android:layout_marginLeft="16.0dp" android:layout_marginTop="16.0dp" android:layout_marginRight="5.0dp" android:layout_marginBottom="16.0dp" android:src="@drawable/ic_delete" app:tint="@color/colorBlue" />
+        <TextView android:textStyle="bold" android:layout_gravity="center_vertical" android:padding="16.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Hapus Obrolan" />
+    </LinearLayout>
+    <LinearLayout android:orientation="horizontal" android:id="@id/block" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <ImageView android:layout_width="24.0dp" android:layout_height="24.0dp" android:layout_marginLeft="16.0dp" android:layout_marginTop="16.0dp" android:layout_marginRight="5.0dp" android:layout_marginBottom="16.0dp" android:src="@drawable/ic_block" app:tint="@color/colorBlue" />
+        <TextView android:textStyle="bold" android:layout_gravity="center_vertical" android:padding="16.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Blokir Kontak" />
+    </LinearLayout>
+</LinearLayout>

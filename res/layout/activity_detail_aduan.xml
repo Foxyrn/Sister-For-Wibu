@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.swiperefreshlayout.widget.SwipeRefreshLayout android:id="@id/swlayout_aduandetail" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:app="http://schemas.android.com/apk/res-auto" xmlns:android="http://schemas.android.com/apk/res/android">
+    <ScrollView android:layout_width="match_parent" android:layout_height="match_parent">
+        <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <LinearLayout android:orientation="vertical" android:background="#ff0087ff" android:layout_width="match_parent" android:layout_height="wrap_content">
+                <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content">
+                    <TextView android:textSize="12.0sp" android:textColor="@color/colorText_white" android:id="@id/txtNomorAduanDetail" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_margin="5.0dp" android:text="Aduan: " android:fontFamily="@font/roboto" />
+                    <TextView android:textSize="12.0sp" android:textColor="@color/colorText_white" android:id="@id/txtTopikDetail" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_margin="5.0dp" android:text="Topik: " android:fontFamily="@font/roboto" />
+                    <TextView android:textSize="12.0sp" android:textColor="@color/colorText_white" android:id="@id/txtSubjekDetail" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_margin="5.0dp" android:text="Subjek: " android:fontFamily="@font/roboto" />
+                    <TextView android:textSize="12.0sp" android:textColor="@color/colorText_white" android:id="@id/txtWaktuDibuatDetail" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_margin="5.0dp" android:text="Waktu Dibuat: " android:layout_weight="1.0" android:fontFamily="@font/roboto" />
+                    <TextView android:textSize="12.0sp" android:textColor="@color/colorText_white" android:id="@id/txtUnitKerjaDetail" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_margin="5.0dp" android:text="Unit Kerja: " android:layout_weight="1.0" android:fontFamily="@font/roboto" />
+                </LinearLayout>
+            </LinearLayout>
+            <androidx.recyclerview.widget.RecyclerView android:id="@id/recycle_detail_aduan" android:scrollbars="vertical" android:layout_width="match_parent" android:layout_height="match_parent" />
+            <TextView android:textSize="16.0sp" android:textStyle="bold" android:textColor="#ff0087ff" android:id="@id/txtKirimJawaban" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="10.0dp" android:layout_marginTop="20.0dp" android:layout_marginRight="10.0dp" android:text="Kirim Jawaban: " android:layout_weight="1.0" android:fontFamily="@font/roboto" />
+            <EditText android:textSize="12.0sp" android:gravity="top" android:id="@id/editJawaban" android:background="@drawable/stroke_rounded_detail_aduan" android:padding="5.0dp" android:layout_width="match_parent" android:layout_height="150.0dp" android:layout_margin="10.0dp" android:hint="Untuk hasil terbaik, kami harap anda jelaskan secara rinci" android:ems="10" android:scrollHorizontally="true" android:singleLine="false" android:selectAllOnFocus="false" android:layout_weight="1.0" android:inputType="textMultiLine" />
+            <Button android:textColor="@color/white" android:layout_gravity="center" android:id="@id/btnKirimJawaban" android:background="@drawable/rounded_bluebutton_aduan_baru" android:layout_width="200.0dp" android:layout_height="40.0dp" android:layout_marginLeft="10.0dp" android:layout_marginRight="10.0dp" android:layout_marginBottom="10.0dp" android:text="Kirim Jawaban" android:fontFamily="@font/roboto" />
+        </LinearLayout>
+    </ScrollView>
+</androidx.swiperefreshlayout.widget.SwipeRefreshLayout>

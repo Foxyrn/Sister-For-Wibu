@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <FrameLayout android:id="@id/frame_container" android:layout_width="0.0dp" android:layout_height="0.0dp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintHorizontal_bias="0.5" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/linearLayout15" app:layout_constraintVertical_bias="0.0" />
+    <LinearLayout android:orientation="vertical" android:id="@id/linearLayout15" android:background="@color/colorBlue" android:paddingLeft="16.0dp" android:paddingTop="10.0dp" android:paddingRight="16.0dp" android:paddingBottom="10.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent">
+        <TextView android:textColor="#ffffffff" android:id="@id/textViewNamaMitra" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginRight="16.0dp" />
+        <TextView android:textColor="#ffffffff" android:id="@id/textViewAlamatMitra" android:layout_width="match_parent" android:layout_height="wrap_content" />
+        <TextView android:textColor="#ffffffff" android:id="@id/textViewNoTelpMitra" android:layout_width="match_parent" android:layout_height="wrap_content" />
+        <TextView android:textColor="#ffffffff" android:id="@id/textViewPembimbing" android:layout_width="match_parent" android:layout_height="wrap_content" />
+        <TextView android:textColor="#ffffffff" android:id="@id/textViewNamaSpv" android:layout_width="match_parent" android:layout_height="wrap_content" />
+    </LinearLayout>
+    <androidx.constraintlayout.widget.ConstraintLayout android:orientation="horizontal" android:id="@id/constraintLayout" android:background="#082196f3" android:layout_width="match_parent" android:layout_height="wrap_content" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintHorizontal_bias="0.5" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" app:layout_constraintVertical_bias="1.0">
+        <Button android:textColor="#ffffffff" android:id="@id/buttonPresensiMagang" android:background="@drawable/rounded_button_blue" android:layout_width="200.0dp" android:layout_height="wrap_content" android:layout_margin="30.0dp" android:text="Presensi" android:layout_weight="1.0" android:textAllCaps="false" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

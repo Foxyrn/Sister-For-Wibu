@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_horizontal" android:layout_gravity="center" android:orientation="vertical" android:layout_width="250.0dp" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:orientation="vertical" android:background="@drawable/ic_widget" android:layout_width="200.0dp" android:layout_height="200.0dp">
+        <TextView android:textColor="#ffffeb3b" android:gravity="center" android:layout_gravity="center" android:id="@id/textView39" android:paddingBottom="8.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="18.0dp" android:text="Sister for Student" android:drawableTop="@drawable/ic_small_notif_logo" />
+        <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="0.0dp">
+            <TextView android:id="@id/id_label" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="text" />
+            <TextView android:id="@id/id_value" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="text 2" />
+        </LinearLayout>
+        <LinearLayout android:gravity="center" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <TextView android:gravity="center" android:id="@id/textViewJadwal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:drawableBottom="@drawable/ic_widget_jadwal" android:layout_weight="1.0" />
+            <TextView android:gravity="center" android:id="@id/launch_url" android:layout_width="wrap_content" android:layout_height="wrap_content" android:drawableBottom="@drawable/ic_widget_qr" android:layout_weight="1.0" />
+            <TextView android:gravity="center" android:id="@id/textViewKehadiran" android:layout_width="wrap_content" android:layout_height="wrap_content" android:drawableBottom="@drawable/ic_widget_kehadiran" android:layout_weight="1.0" />
+        </LinearLayout>
+        <TextView android:gravity="center" android:layout_gravity="center" android:id="@id/textViewHome" android:background="@drawable/circle" android:layout_width="40.0dp" android:layout_height="40.0dp" android:layout_marginTop="12.0dp" android:drawableBottom="@drawable/ic_widget_round_home" android:foregroundGravity="center" />
+    </LinearLayout>
+</LinearLayout>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:orientation="vertical" android:id="@id/linearLayout2" android:layout_width="0.0dp" android:layout_height="wrap_content" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintHorizontal_bias="0.5" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent">
+        <LinearLayout android:gravity="center" android:orientation="horizontal" android:background="@drawable/rounded_buttom_background" android:layout_width="match_parent" android:layout_height="55.0dp">
+            <TextView android:textColor="@color/colorText_white" android:id="@id/tv_status" android:padding="5.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_margin="5.0dp" android:text="-" android:layout_weight="1.0" app:fontFamily="@font/roboto" />
+            <TextView android:textColor="@color/colorText_white" android:gravity="center_vertical" android:id="@id/tv_cetak" android:padding="5.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_margin="5.0dp" android:text="Cetak Tagihan" android:drawableLeft="@drawable/ic_file_download_tagihan_enable" android:drawablePadding="5.0dp" android:layout_weight="1.0" app:fontFamily="@font/roboto" />
+        </LinearLayout>
+    </LinearLayout>
+    <TextView android:textColor="@color/colorRed" android:id="@id/tv_msg" android:padding="6.0dp" android:visibility="gone" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_marginTop="4.0dp" android:text="-" android:lineSpacingExtra="4.0sp" app:fontFamily="@font/roboto" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintHorizontal_bias="0.5" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/linearLayout2" />
+    <androidx.core.widget.NestedScrollView android:layout_width="0.0dp" android:layout_height="0.0dp" android:fillViewport="true" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintHorizontal_bias="0.5" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/tv_msg">
+        <androidx.recyclerview.widget.RecyclerView android:id="@id/rc_tagihan" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginTop="8.0dp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintHorizontal_bias="0.5" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/tv_msg" />
+    </androidx.core.widget.NestedScrollView>
+</androidx.constraintlayout.widget.ConstraintLayout>

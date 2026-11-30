@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <TextView android:textStyle="bold" android:textColor="#ff0d2542" android:gravity="center" android:id="@id/tv_kode" android:background="@drawable/mbkmkode_stroke" android:padding="4.0dp" android:layout_width="100.0dp" android:layout_height="wrap_content" android:layout_marginBottom="4.0dp" android:text="kode" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" app:layout_constraintVertical_bias="0.0" />
+    <TextView android:textStyle="bold" android:textColor="#ffffffff" android:gravity="center" android:id="@id/tv_status" android:background="@drawable/roundedbutton_orange" android:padding="4.0dp" android:layout_width="100.0dp" android:layout_height="wrap_content" android:layout_marginBottom="8.0dp" android:text="proses" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintTop_toTopOf="parent" app:layout_constraintVertical_bias="0.0" />
+</androidx.constraintlayout.widget.ConstraintLayout>
